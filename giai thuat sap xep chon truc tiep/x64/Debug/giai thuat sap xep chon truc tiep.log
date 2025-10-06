@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\file c++\cau truc du lieu va giai thuat\bài tập\giai thuat sap xep chon truc tiep\giai thuat sap xep chon truc tiep\hamThucToanSapXep.h(21,9): warning C4101: 'i': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+C:\file c++\cau truc du lieu va giai thuat\bài tập\giai thuat sap xep chon truc tiep\giai thuat sap xep chon truc tiep\hamThucToanSapXep.h(34,9): warning C4101: 'i': unreferenced local variable
+  (compiling source file 'main.cpp')
+  
+  giai thuat sap xep chon truc tiep.vcxproj -> C:\file c++\cau truc du lieu va giai thuat\bài tập\giai thuat sap xep chon truc tiep\x64\Debug\giai thuat sap xep chon truc tiep.exe
