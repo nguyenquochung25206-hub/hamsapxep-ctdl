@@ -21,7 +21,7 @@ int main() {
     cout << endl;
     // minh hoa giai thuat sap xep doi cho truc tiep INTERCHANGE SORT
     INTERCHANGE_SORT(a, n);
-    cout << "mang sau khi sap xep INSERTION_SORT la:";
+    cout << "mang sau khi sap xep INTERCHANGE_SORT la:";
     for (int i = 0; i < n; i++) {
         cout << a[i] << " ";
     }
@@ -35,7 +35,13 @@ int main() {
     }
     cout << endl;
     QUICK_SORT(a, 0, n - 1);
-    cout << "mang sai khi sap xep QUICK_SORT la: ";
+    cout << "mang sau khi sap xep QUICK_SORT la: ";
+    for (int i = 0; i < n; i++) {
+        cout << a[i] << " ";
+    }
+    cout << endl;
+    INSERTION_SORT(a, n);
+    cout << "mang sau khi sap xep INSERTION_SORT: la ";
     for (int i = 0; i < n; i++) {
         cout << a[i] << " ";
     }

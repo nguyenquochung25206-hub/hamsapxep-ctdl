@@ -29,6 +29,18 @@ void INTERCHANGE_SORT(int a[], int n) {
         }
     }
 }
+// CHÈN TRỰC TIẾP – INSERTION SORT
+void INSERTION_SORT(int a[], int n) {
+    int pos, i, x;
+    for (i = 1; i < n; i++) {
+        x = a[i]; pos = i - 1;
+        while (pos >= 0 && a[pos] > x) {
+            a[pos + 1] = a[pos]; pos--;
+        }
+        a[pos + 1] = x;
+    }
+
+}
 // SẮP XẾP NỔI BỌT – BUBBLE SORT
 void BUBBLE_SORT(int a[], int n) {
     int i, j;
@@ -58,4 +70,4 @@ void QUICK_SORT(int a[], int left, int right) {
         QUICK_SORT(a, i, right);
 }
 // SẮP XẾP VUN ĐỐNG – HEAP SORT
-void HEAP_SORT ()
+void HEAP_SORT (){}
